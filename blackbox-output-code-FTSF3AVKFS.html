@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neonova 2026 - Future Tech Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Initializing Future...</div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div id="scrollProgress" class="scroll-progress"></div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor" class="cursor"></div>
+    <div id="cursorTrail" class="cursor-trail"></div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+        </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-glow">NEONOVA</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#interactive" class="nav-link">Interactive</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title" data-typewriter>
+                    Welcome to <span class="gradient-text">Neonova</span>
+                    <span class="cursor" id="typewriterCursor">|</span>
+                </h1>
+                <p class="hero-subtitle">The Future of Immersive Technology - 2026</p>
+                <button class="cta-button" onclick="scrollToSection('features')">
+                    Explore Future
+                    <div class="button-glow"></div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Core Features</h2>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="card-icon">🚀</div>
+                    <h3>Hyper Speed</h3>
+                    <p>Lightning-fast performance with quantum processing</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon">🧠</div>
+                    <h3>AI Neural Core</h3>
+                    <p>Next-gen artificial intelligence integration</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon">🌌</div>
+                    <h3>Holographic UI</h3>
+                    <p>Immersive 3D interface experiences</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon">🔮</div>
+                    <h3>Future Vision</h3>
+                    <p>Predictive analytics and foresight</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h2 class="section-title">About Neonova</h2>
+                    <p>Neonova represents the pinnacle of 2026 technology. Born from the fusion of quantum computing, neural networks, and holographic displays, we create experiences that transcend reality.</p>
+                    <p>Our mission is to bridge the gap between human imagination and digital possibility, delivering seamless, immersive interactions that redefine user experience.</p>
+                    <button class="cta-button secondary">Learn More</button>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="image-placeholder">
+                        <div class="image-glow"></div>
+                        <div class="tech-lines"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Visual Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-gallery="1">
+                    <div class="gallery-overlay">
+                        <span>Quantum Core</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-gallery="2">
+                    <div class="gallery-overlay">
+                        <span>Holo Display</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-gallery="3">
+                    <div class="gallery-overlay">
+                        <span>Neural Network</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-gallery="4">
+                    <div class="gallery-overlay">
+                        <span>Future Interface</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Lightbox -->
+        <div id="lightbox" class="lightbox">
+            <div class="lightbox-content">
+                <span class="lightbox-close">&times;</span>
+                <div class="lightbox-image"></div>
+                <div class="lightbox-nav">
+                    <button class="nav-prev">❮</button>
+                    <button class="nav-next">❯</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Section -->
+    <section id="interactive" class="interactive">
+        <div class="container">
+            <h2 class="section-title">Interactive Experience</h2>
+            <div class="interactive-content">
+                <div class="interactive-panel" id="interactivePanel">
+                    <div class="panel-glow"></div>
+                    <h3>Neural Wave Generator</h3>
+                    <p>Click to generate quantum waves</p>
+                    <button class="wave-button" id="waveButton">Generate Waves</button>
+                </div>
+                <canvas id="waveCanvas" class="wave-canvas"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="cta-button full-width">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
